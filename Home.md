@@ -22,6 +22,8 @@ El procediment estandard per a encriptar i desencriptar en java és:
 
 Exemple amb l'algoritme RSA i possibilitat d'escollir longitud de clau i encriptació segura.
 
+Pots accedir al codi complet [aquí](https://github.com/jvidal86/M9-UF1/blob/main/Exemple02RSA.java)
+
 * Generar les claus
 
 ```java
