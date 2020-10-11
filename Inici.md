@@ -51,6 +51,18 @@ String encryptedMessage = Base64.getEncoder().encodeToString(cipher.doFinal(miss
 System.out.println("Encrypted: " + encryptedMessage);
 ```
 
+La segona versió és la "senzilla" utiltizant l'array de bytes que retorna `dofinal()` i la classe `String`.
+
+```java
+byte[] encryptedMessage = cipher.doFinal(missatge.getBytes());
+System.out.println("Encrypted: " + hex(encryptedMessage));
+```
+*Nota: La funció hex la hem definit al codi per a visualitzar els bytes.*
+
+* Desencriptar
+
+* Executar la desencriptació
+
 #### Limits de la Encriptació
 
 Utilitzant l'algoritme RSA de manera directa (PKCS#1 "old-style") amb una clau de *n* bits, podem encriptar missatges de *floor(n/8)-11* bytes.
